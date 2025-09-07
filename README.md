@@ -72,9 +72,3 @@ Jupyter Lab/Notebook
 License
 This project is open source and available under the MIT License.
 
-yaml
-Copy code
-
----
-
-👉 Do you also want me to generate the **`environment.yml`** file for Conda so people can set it up in one step?
